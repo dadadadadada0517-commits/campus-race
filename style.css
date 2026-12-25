@@ -385,3 +385,4 @@ html:not(.por) #hud:has(.cut.on) .pops{top:calc(17.6rem + var(--st))}.por .pops{
 .por .ms small{min-width:5rem;font-size:.92rem}.por .ms b{font-size:1.05rem}.por .p-result .hp.sm{display:none}
 .por .sws{gap:.4rem}.por .sw{padding:.25rem .5rem;font-size:1rem}.por .sw:not(.mini){flex:1;flex-wrap:wrap;justify-content:center;gap:.15rem .3rem;padding:.35rem .2rem;white-space:nowrap}.por .mp{overflow:visible}.por .mp img{border-radius:.9rem}.por .mp button b{font-size:.78rem;padding:0 .35rem}.por .mp button i{width:1.7rem;height:1.7rem;line-height:1.4rem;font-size:.9rem}.por .hw li{font-size:.96rem}.por .hw .th{width:2.5rem;height:2.5rem}
 @media (prefers-reduced-motion:reduce){.btn.big{animation:none}}
+.jl{display:inline-block;max-width:100%}

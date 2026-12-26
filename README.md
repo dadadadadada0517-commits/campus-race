@@ -7,4 +7,4 @@
 
 - 電腦、手機都能玩，直接用瀏覽器打開，不用安裝、不用登入。
 - 手機請拿直的玩；用「加入主畫面」開啟，全螢幕更好玩。
-- 角色、校園插圖：Nano Banana；配樂：Suno；配音：ElevenLabs；3D 引擎：[three.js](https://threejs.org/)（MIT 授權）。
+- 角色、校園插圖：Nano Banana；配樂：Suno；配音：ElevenLabs；部分煙火特效：[00GameDevs](https://00gamedevs.com/zh-TW/)（MIT 授權）；3D 引擎：[three.js](https://threejs.org/)（MIT 授權）。
